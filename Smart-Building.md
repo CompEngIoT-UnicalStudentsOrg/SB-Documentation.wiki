@@ -4,7 +4,12 @@ The principle idea is to divide the architecture of the project in 3 infrastruct
 * [Edge devices](https://github.com/CompEngIoT-UnicalStudentsOrg/SB-Documentation/wiki/Smart-Building#edge-devices)
 * [Cloud](https://github.com/CompEngIoT-UnicalStudentsOrg/SB-Documentation/wiki/Smart-Building#cloud)
 
+
+
+
 ![Project Draw](https://github.com/CompEngIoT-UnicalStudentsOrg/SB-Documentation/blob/main/IoT%20Project%20draw.png)
+
+
 
 ## End devices
 The End devices in our system are represented by a set of Arduino (and/ or maybe some ESP32) divided one of each room of our house.
