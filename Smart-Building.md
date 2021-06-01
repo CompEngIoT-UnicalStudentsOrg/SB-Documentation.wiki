@@ -7,7 +7,7 @@ The principle idea is to divide the architecture of the project in 3 infrastruct
 
 
 
-![Project Draw](https://github.com/CompEngIoT-UnicalStudentsOrg/SB-Documentation/blob/main/IoT%20Project%20draw.png)
+![Project Draw](https://github.com/CompEngIoT-UnicalStudentsOrg/SB-Documentation/blob/main/iot-project-pic.png)
 
 
 
