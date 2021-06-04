@@ -1,1 +1,1 @@
-[Smart Building - First Idea](https://github.com/CompEngIoT-UnicalStudentsOrg/SB-Documentation/wiki/Smart-Building---First-Idea)
+CompEngIoT - SB-Documentation Wiki
