@@ -47,3 +47,4 @@ git push origin new-branch-name
 
 In order, these commands will change directory into the one of this project, switches to the main branch, fetches the new data from github, pulls them into your local copy, creates a new branch called **new-branch-name** starting from the main branch, and then creates that branch on github too.
 
+Once you do that you are ready to work on your task.
