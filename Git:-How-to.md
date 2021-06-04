@@ -60,3 +60,4 @@ Once you commit your changes, you can push them by clicking on the three dots ne
 
 ## Opening a pull request
 
+After you commit changes for a couple of times, if you think you have finished your task, you can request to merge your work into the main branch by opening a pull request. You can open one by going to pull request -> new pull request, and choosing the main branch as the base, and your branch as the compare one. Assign the pull request to yourself and assign the review process to someone else. When the reviewer checks it, they will decide if it's ok to merge and do so.
