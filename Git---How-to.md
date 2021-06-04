@@ -7,6 +7,8 @@ This project is managed through the git versioning software. Git allows you to w
   - [Linux](#linux)
 - [Getting a copy of the project](#getting-a-copy-of-the-project)
 - [Working on a task](#working-on-a-task)
+- [Committing changes](#committing-changes)
+- [Opening a pull request](#opening-a-pull-request)
 
 ## Installing git
 
@@ -48,3 +50,12 @@ git push origin new-branch-name
 In order, these commands will change directory into the one of this project, switches to the main branch, fetches the new data from github, pulls them into your local copy, creates a new branch called **new-branch-name** starting from the main branch, and then creates that branch on github too.
 
 Once you do that you are ready to work on your task.
+
+## Committing changes
+
+After you work for a bit on your task, you can commit any changes that you want using the **git commit** command. If you use vscode, you can do that directly from **View -> SCM**. Once you click on that menu, a view on the left opens up.
+
+In this view you can click on the **+** symbol on each file you want to commit, then write a commit message with the right [format specified in the commit strategy wiki page](https://github.com/CompEngIoT-UnicalStudentsOrg/SB-Documentation/wiki/Commit-strategy).
+Once you commit your changes, you can push them by clicking on the three dots near the commit message area and then click on **push**.
+
+## Opening a pull request
