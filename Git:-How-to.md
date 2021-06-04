@@ -55,7 +55,8 @@ Once you do that you are ready to work on your task.
 
 After you work for a bit on your task, you can commit any changes that you want using the **git commit** command. If you use vscode, you can do that directly from **View -> SCM**. Once you click on that menu, a view on the left opens up.
 
-In this view you can click on the **+** symbol on each file you want to commit, then write a commit message with the right [format specified in the commit strategy wiki page](https://github.com/CompEngIoT-UnicalStudentsOrg/SB-Documentation/wiki/Commit-strategy).
+In this view you can click on the **+** symbol on each file you want to commit, then write a commit message with the right [format specified in the commit strategy wiki page](https://github.com/CompEngIoT-UnicalStudentsOrg/SB-Documentation/wiki/Commit-strategy) in the *Message* area.
 Once you commit your changes, you can push them by clicking on the three dots near the commit message area and then click on **push**.
 
 ## Opening a pull request
+
